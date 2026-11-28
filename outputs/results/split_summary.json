@@ -1,0 +1,11 @@
+{
+  "id_column": "ID",
+  "total_rows": 115332,
+  "total_patients": 3212,
+  "train_rows": 91774,
+  "test_rows": 23558,
+  "train_patients": 2559,
+  "test_patients": 653,
+  "shared_patients": 0,
+  "method": "StratifiedGroupKFold(n_splits=5), 1 fold = test"
+}
