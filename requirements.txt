@@ -1,0 +1,10 @@
+# Tested with Python 3.11 / 3.12 / 3.13.
+# Versions are pinned so that BOTH members get identical results and the
+# saved checkpoint (best_model.joblib) loads on both laptops.
+numpy==2.1.3
+pandas==2.2.3
+scikit-learn==1.5.2
+matplotlib==3.9.2
+seaborn==0.13.2
+joblib==1.4.2
+openpyxl==3.1.5

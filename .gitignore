@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# VS Code / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.out
+report/*.synctex.gz
+report/*.bbl
+report/*.blg
+
+# data/, models/ and outputs/ are NOT ignored on purpose:
+# the submission needs Train.csv, test.csv and the best checkpoint.
+# Only the all_models folder (large, re-creatable) is ignored.
+models/all_models/
