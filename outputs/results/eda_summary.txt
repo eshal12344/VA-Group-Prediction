@@ -1,0 +1,61 @@
+=== EDA SUMMARY (training set) ===
+Rows: 91774   Columns: 16
+Patients: 2559  (ID column: ID)
+Target: grouped_VA  classes: ['0-35', '36-52', '53-69', 'ge70']
+
+Class counts:
+grouped_VA
+ge70     43518
+53-69    23518
+0-35     14182
+36-52    10556
+Imbalance ratio (largest/smallest): 4.12
+
+Binary features: []
+Discrete numeric features: []
+Continuous features: ['DaysSinceBaseline', 'Neurosensory', 'RPE', 'IRF', 'SRF', 'SHRM', 'Drusenoid_PED', 'Serous_PED', 'Fibrovascular_PED']
+Categorical features: ['Eye', 'FirstTreatedEye', 'Gender', 'grouped_ethnicity', 'grouped_age']
+Dropped columns: ID (patient identifier (used only for grouping))
+
+Missing values: none
+
+Continuous feature statistics:
+                     count        mean        std     min        25%        50%        75%         max
+DaysSinceBaseline  91774.0      574.23     509.21 -1645.0      171.0      461.0      889.0      3550.0
+Neurosensory       91774.0  6203767.69  766745.68     0.0  5836937.3  6235737.0  6593205.3  16719497.2
+RPE                91774.0   536515.91   84220.07     0.0   498044.8   542896.0   586571.5   1012049.6
+IRF                91774.0    46704.13  336438.16     0.0        4.8       95.6     2118.0  12418562.0
+SRF                91774.0    57178.71  228240.86     0.0       14.4      522.0    10773.2   8574541.2
+SHRM               91774.0    80615.07  235985.09     0.0       36.9     2818.2    44964.4   5073067.6
+Drusenoid_PED      91774.0    46828.00   72304.39     0.0     7285.0    24092.8    60451.8   1538607.6
+Serous_PED         91774.0      986.27   10656.38     0.0        0.0        0.0       16.8   1368909.2
+Fibrovascular_PED  91774.0   260265.90  533753.50     0.0     3900.4    55838.6   277452.8  13926238.8
+
+Records per patient: mean 35.86, min 1, max 145
+
+Median of continuous features per class:
+grouped_VA              0-35      36-52      53-69       ge70
+DaysSinceBaseline      476.0      479.0      441.0      462.0
+Neurosensory       5940577.6  6048771.6  6158420.6  6364534.6
+RPE                 489495.4   517732.2   536588.8   566907.0
+IRF                   2954.6      513.2      127.2       26.0
+SRF                   2743.6      975.4      740.8      139.6
+SHRM                127892.0    26347.4     4153.8      252.4
+Drusenoid_PED        17955.4    25112.6    29809.8    23499.6
+Serous_PED               0.0        0.0        0.0        0.0
+Fibrovascular_PED   338804.6   128730.0    71774.0    15488.2
+
+Skewness of log-transformed features (before):
+Serous_PED           57.46
+IRF                  15.72
+SRF                  10.44
+Drusenoid_PED         6.29
+SHRM                  6.28
+Fibrovascular_PED     5.19
+
+Top correlated feature pairs (|r|):
+Neurosensory  RPE                  0.612
+SHRM          Fibrovascular_PED    0.473
+IRF           SRF                  0.359
+Neurosensory  IRF                  0.351
+SRF           Fibrovascular_PED    0.342
