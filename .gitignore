@@ -19,6 +19,5 @@ report/*.bbl
 report/*.blg
 
 # data/, models/ and outputs/ are NOT ignored on purpose:
-# the submission needs Train.csv, test.csv and the best checkpoint.
-# Only the all_models folder (large, re-creatable) is ignored.
-models/all_models/
+# the submission needs Train.csv, test.csv and the best checkpoint,
+# and the testing step (other laptop) needs every trained model.

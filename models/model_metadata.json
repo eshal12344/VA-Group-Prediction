@@ -1,0 +1,175 @@
+{
+  "model_name": "Gradient Boosting",
+  "best_params": {
+    "learning_rate": "0.05",
+    "max_leaf_nodes": "15"
+  },
+  "target": "grouped_VA",
+  "classes": [
+    "0-35",
+    "36-52",
+    "53-69",
+    "ge70"
+  ],
+  "id_column": "ID",
+  "numeric_features": [
+    {
+      "name": "DaysSinceBaseline",
+      "min": -1645.0,
+      "max": 3550.0,
+      "median": 461.0,
+      "is_binary": false,
+      "is_integer": true,
+      "values": null
+    },
+    {
+      "name": "Neurosensory",
+      "min": 0.0,
+      "max": 16719497.2,
+      "median": 6235737.0,
+      "is_binary": false,
+      "is_integer": false,
+      "values": null
+    },
+    {
+      "name": "RPE",
+      "min": 0.0,
+      "max": 1012049.6,
+      "median": 542896.0,
+      "is_binary": false,
+      "is_integer": false,
+      "values": null
+    },
+    {
+      "name": "IRF",
+      "min": 0.0,
+      "max": 12418562.0,
+      "median": 95.6,
+      "is_binary": false,
+      "is_integer": false,
+      "values": null
+    },
+    {
+      "name": "SRF",
+      "min": 0.0,
+      "max": 8574541.2,
+      "median": 522.0,
+      "is_binary": false,
+      "is_integer": false,
+      "values": null
+    },
+    {
+      "name": "SHRM",
+      "min": 0.0,
+      "max": 5073067.6,
+      "median": 2818.2,
+      "is_binary": false,
+      "is_integer": false,
+      "values": null
+    },
+    {
+      "name": "Drusenoid_PED",
+      "min": 0.0,
+      "max": 1538607.6,
+      "median": 24092.800000000003,
+      "is_binary": false,
+      "is_integer": false,
+      "values": null
+    },
+    {
+      "name": "Serous_PED",
+      "min": 0.0,
+      "max": 1368909.2,
+      "median": 0.0,
+      "is_binary": false,
+      "is_integer": false,
+      "values": null
+    },
+    {
+      "name": "Fibrovascular_PED",
+      "min": 0.0,
+      "max": 13926238.8,
+      "median": 55838.6,
+      "is_binary": false,
+      "is_integer": false,
+      "values": null
+    }
+  ],
+  "categorical_features": [
+    {
+      "name": "Eye",
+      "categories": [
+        "Left",
+        "Right"
+      ],
+      "most_frequent": "Right"
+    },
+    {
+      "name": "FirstTreatedEye",
+      "categories": [
+        "Both",
+        "Left",
+        "Right"
+      ],
+      "most_frequent": "Right"
+    },
+    {
+      "name": "Gender",
+      "categories": [
+        "Female",
+        "Male"
+      ],
+      "most_frequent": "Female"
+    },
+    {
+      "name": "grouped_ethnicity",
+      "categories": [
+        "Asian",
+        "Black",
+        "Other or unknown",
+        "White"
+      ],
+      "most_frequent": "White"
+    },
+    {
+      "name": "grouped_age",
+      "categories": [
+        "50-59",
+        "60-69",
+        "70-79",
+        "ge80"
+      ],
+      "most_frequent": "ge80"
+    }
+  ],
+  "log_features": [
+    "IRF",
+    "SRF",
+    "SHRM",
+    "Drusenoid_PED",
+    "Serous_PED",
+    "Fibrovascular_PED"
+  ],
+  "dropped_columns": {
+    "ID": "patient identifier (used only for grouping)"
+  },
+  "cv_scores": {
+    "accuracy_mean": 0.5358111862073509,
+    "accuracy_std": 0.0070544731699827435,
+    "balanced_accuracy_mean": 0.49430983883003493,
+    "balanced_accuracy_std": 0.006585294375848563,
+    "precision_macro_mean": 0.48226348941335095,
+    "precision_macro_std": 0.006633811263557659,
+    "recall_macro_mean": 0.49430983883003493,
+    "recall_macro_std": 0.006585294375848563,
+    "f1_macro_mean": 0.4833274761536287,
+    "f1_macro_std": 0.005784689133959752,
+    "f1_weighted_mean": 0.549036289793269,
+    "f1_weighted_std": 0.00609114269665034,
+    "train_f1_macro_mean": 0.6175840344668326
+  },
+  "n_train_rows": 91774,
+  "n_train_patients": 2559,
+  "sklearn_version": "1.5.2",
+  "trained_on": "2026-11-30 08:29"
+}
