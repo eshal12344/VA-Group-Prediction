@@ -4,6 +4,9 @@ Owner: shared (Bilal + Eshal)
 
 If your dataset uses different column names, change them HERE only.
 """
+import os
+# Windows 11 has no "wmic" tool; tell joblib the CPU count directly
+os.environ.setdefault("LOKY_MAX_CPU_COUNT", str(os.cpu_count() or 1))
 from pathlib import Path
 
 # ----------------------------------------------------------------------------

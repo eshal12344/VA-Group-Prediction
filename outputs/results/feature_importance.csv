@@ -1,0 +1,15 @@
+feature,importance_mean,importance_std
+SHRM,0.08146,0.00288
+RPE,0.03382,0.0012
+IRF,0.02048,0.00206
+Neurosensory,0.01138,0.00045
+FirstTreatedEye,0.01135,0.00118
+Eye,0.00849,0.00117
+SRF,0.00765,0.00085
+DaysSinceBaseline,0.00561,0.00122
+grouped_age,0.00253,0.00272
+grouped_ethnicity,0.00146,0.00094
+Drusenoid_PED,-0.00044,0.00064
+Serous_PED,-0.00086,0.00059
+Fibrovascular_PED,-0.00121,0.00162
+Gender,-0.00137,0.00058
